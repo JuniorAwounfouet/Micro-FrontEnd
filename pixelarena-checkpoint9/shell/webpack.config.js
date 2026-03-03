@@ -47,8 +47,6 @@ module.exports = {
       name: 'shell',
       remotes: {
         mfeHeader: 'mfeHeader@http://localhost:3001/remoteEntry.js',
-        // lobby is served on 3002; the previous 3005 port prevented the
-        // module from loading and produced console errors in the shell.
         mfeLobby: 'mfeLobby@http://localhost:3002/remoteEntry.js',
         mfeCatalog: 'mfeCatalog@http://localhost:3003/remoteEntry.js',
         mfeCart: 'mfeCart@http://localhost:3004/remoteEntry.js',
