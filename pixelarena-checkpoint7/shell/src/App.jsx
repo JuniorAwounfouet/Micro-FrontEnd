@@ -1,6 +1,9 @@
 import React, { Suspense, lazy } from 'react';
 import './App.css';
 
+// The exposed modules from each MFE are named without the extra './' prefix.
+// Using 'mfeX/./Component' would resolve to '././Component' inside the container,
+// which doesn't match any exposed key and leads to the "Module does not exist" error.
 const Header = lazy(() => import('mfeHeader/Navbar'));
 const Lobby = lazy(() => import('mfeLobby/Lobby'));
 const Catalog = lazy(() => import('mfeCatalog/Catalog'));
