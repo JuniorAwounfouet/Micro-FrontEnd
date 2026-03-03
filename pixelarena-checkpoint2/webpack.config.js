@@ -42,7 +42,6 @@ module.exports = {
   plugins: [
     new ModuleFederationPlugin({
       // TODO 1: Donner un nom au Shell
-
       name: 'shell',
 
       // TODO 2: Configurer les remotes (vide pour l'instant)
